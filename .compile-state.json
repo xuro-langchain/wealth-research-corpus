@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "compiled_from": "1de5cadd8d7afcde894367a4ca3b9b4236f7b507",
+  "compiled_from": "96251ef0fe3b65ee8b5ac93c8e10a5a986e06db1",
   "status": "complete",
-  "compiled_at": "2026-12-24T14:52:44Z",
+  "compiled_at": "2026-12-25T14:49:00Z",
   "attempts": 1,
-  "workflow_run_url": "https://github.com/xuro-langchain/wealth-research-corpus/actions/runs/51608742140",
+  "workflow_run_url": "https://github.com/xuro-langchain/wealth-research-corpus/actions/runs/51802185665",
   "claims": {
     "total": 124,
     "added": 0,
